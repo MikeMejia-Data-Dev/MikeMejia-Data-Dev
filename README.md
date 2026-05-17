@@ -83,17 +83,17 @@ Currently developing modern applications and data systems using industry-standar
 ### Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINK">
+  <a href="https://linkedin.com/in/www.linkedin.com/in/miguel-angel-mejia-mejia">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   
-  <a href="mailto:your_email@gmail.com">
+  <a href="mailto:miguel.a.mejia1826@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue" />
+<img src="https://komarev.com/ghpvc/?username=MikeMejia-Data-Dev&style=for-the-badge&color=blue" />
 
 </div>
