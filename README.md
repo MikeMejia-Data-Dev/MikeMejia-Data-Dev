@@ -223,6 +223,7 @@ I enjoy building scalable data solutions, automating workflows, and designing cl
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MikeMejia-Data-Dev)
+[![Linkedin](https://img.shields.io/badge/Linkedin-181717?style=for-the-badge&logo=github&logoColor=blue)](https://www.linkedin.com/in/miguel-angel-mejia-mejia)
 
 </div>
 
